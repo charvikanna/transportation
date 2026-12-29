@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Our colors. Defining --color-lake here lets us write bg-lake, text-lake, etc. */
+@theme {
+  --color-lake: #0e4452;
+  --color-ink: #14262c;
+  --color-brand: #b3261e;
+  --color-mist: #eef3f1;
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+}
+
+/* A clear outline for people who navigate with the keyboard. */
+:focus-visible {
+  outline: 3px solid #e59a3c;
+  outline-offset: 2px;
+}
